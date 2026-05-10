@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <a href="dashboard.html">&#8592; Kembali ke Dashboard</a>
+        </div>
+
+        <div class="card">
+            <h2 class="text-center">Tracking Pengiriman</h2>
+            <form onsubmit="cariTracking(event)">
+                <div class="form-group">
+                    <label>No. DO/Billing</label>
+                    <input type="text" id="no_do" class="form-control"
+                        placeholder="Masukkan Nomor DO (Coba: 2023001234)" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: auto;">Cari</button>
+            </form>
+        </div>
+
+        <div id="hasil-tracking"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

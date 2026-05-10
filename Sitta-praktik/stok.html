@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Informasi Stok Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <a href="dashboard.html">&#8592; Kembali ke Dashboard</a>
+        </div>
+
+        <h2 class="text-center">Informasi Bahan Ajar</h2>
+        <p class="text-center" style="margin-bottom:20px;">Peragaan Data Bahan Ajar</p>
+
+        <div class="card">
+            <h3>Tambah Stok Baru</h3>
+            <form id="form-tambah-stok" onsubmit="tambahStokBaru(event)">
+                <div class="stok-grid" style="grid-template-columns: 1fr 1fr;">
+                    <input type="text" id="input-kodelokasi" class="form-control" placeholder="Kode Lokasi" required>
+                    <input type="text" id="input-kodebarang" class="form-control" placeholder="Kode Barang" required>
+                    <input type="text" id="input-namabarang" class="form-control" placeholder="Nama Barang" required>
+                    <input type="text" id="input-jenis" class="form-control" placeholder="Jenis Barang (cth: BMP)"
+                        required>
+                    <input type="text" id="input-edisi" class="form-control" placeholder="Edisi" required>
+                    <input type="number" id="input-stok" class="form-control" placeholder="Jumlah Stok" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top: 15px;">Tambah Data</button>
+            </form>
+        </div>
+
+        <div class="stok-grid" id="stok-container">
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

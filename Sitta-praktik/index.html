@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card" style="max-width: 400px; margin: 100px auto;">
+            <h2 class="text-center">Selamat Datang</h2>
+            <p class="text-center">Aplikasi Pemesanan Bahan Ajar SITTA</p>
+            <hr style="margin: 15px 0;">
+
+            <form onsubmit="prosesLogin(event)">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Masuk</button>
+            </form>
+
+            <div class="text-center">
+                <button class="btn-link" onclick="bukaModal('modalLupaPwd')">Lupa password?</button>
+                <br>
+                <button class="btn-link" onclick="bukaModal('modalDaftar')">Belum punya akun?</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalLupaPwd" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="tutupModal('modalLupaPwd')">&times;</span>
+            <h3>Lupa Password</h3>
+            <p>Silakan hubungi administrator SITTA Pusat untuk melakukan reset password akun Anda.</p>
+        </div>
+    </div>
+
+    <div id="modalDaftar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="tutupModal('modalDaftar')">&times;</span>
+            <h3>Daftar Akun Baru</h3>
+            <p>Pembuatan akun baru hanya dapat dilakukan melalui pengajuan ke UPBJJ atau Administrator Pusat.</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
